@@ -1,0 +1,48 @@
+site_name: 小金的简易领域
+site_url: https://jyc1538.github.io/
+theme:
+  name: material
+  language: zh
+  features:
+    - search.highlight
+    - search.suggest
+plugins:
+  - search:
+      lang: zh
+      separator: '[\s\-,:!=\[\]()"/]+|(?<=[\u4e00-\u9fff])'
+nav:
+  - 主页: index.md
+  - protocol:
+      - 简介: course/index.md
+      - 蛋白相关:
+          - 原核蛋白表达与纯化: course/prokaryotic-purification.md
+          - HIS 标签蛋白纯化: course/his-tag-purification.md
+          - HIS 测试纯化 SOP（含 TEV 酶切）: course/his-purification-tev.md
+          - Strep 标签蛋白纯化: course/strep-tag-purification.md
+      - 互作实验:
+          - Co-Immunoprecipitation (CoIP): course/co-immunoprecipitation.md
+          - GST Pull-Down: course/gst-pull-down.md
+          - 酵母双杂（Y2H Gold）: course/yeast-two-hybrid.md
+      - 核酸相关:
+          - BSP 甲基化: course/bsp-methylation.md
+          - RNA 探针原位杂交: course/rna-in-situ-hybridization.md
+          - 地高辛原位杂交与免疫: course/dig-in-situ-hybridization.md
+          - 植物组织免疫杂交: course/immunoblotting.md
+      - 其他实验:
+          - DARTS 实验方案: course/darts-protocol.md
+          - 大豆原生质体分离与转化: course/soybean-protoplasts.md
+          - 线虫 RNA 沉默: course/nematode-rna-silencing.md
+          - 酶活性测定: course/enzyme-activity-assay.md
+      - 仪器与试剂:
+          - AKTA pure 操作流程: course/akta-pure.md
+          - AIM Medium 配制: course/aim-medium.md
+          - 透射电镜样品制备: course/transmission-electron-microscopy.md
+      - 参考:
+          - 示例文章: course/example.md
+  - 文献学习:
+      - 简介: friends/index.md
+      - 已读文献:
+          - 总览: reading/index.md
+          - 线虫相关: reading/nematode.md
+          - 非线虫相关: reading/non_nematode.md
+  - 关于: about/index.md
